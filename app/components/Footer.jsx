@@ -110,18 +110,17 @@ export default function Footer() {
   };
 
   return (
-    <footer className="relative bg-gradient-to-br from-slate-950 via-slate-900 to-black text-slate-400 border-t border-slate-800/50 overflow-hidden">
+    <footer className="relative bg-black text-slate-400 border-t border-slate-800/50 overflow-hidden">
+      
+      {/* ─── LIGHT FROM BOTTOM ────────────────────────────────────────────── */}
+      <div className="absolute bottom-0 left-0 right-0 h-[400px] bg-gradient-to-t from-blue-500/20 via-purple-500/10 to-transparent pointer-events-none"></div>
+      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[800px] h-[300px] bg-blue-600/30 blur-[150px] pointer-events-none"></div>
+      <div className="absolute bottom-0 right-0 w-[500px] h-[300px] bg-purple-600/20 blur-[130px] pointer-events-none"></div>
       
       {/* ─── BACKGROUND EFFECTS ──────────────────────────────────────────────── */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#1f29370a_1px,transparent_1px),linear-gradient(to_bottom,#1f29370a_1px,transparent_1px)] bg-[size:30px_30px] pointer-events-none"></div>
       
       <div className="absolute top-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-blue-500 to-transparent"></div>
-
-      <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-40">
-        <div className="absolute -top-40 right-1/4 w-[600px] h-[350px] bg-blue-600/10 rounded-full blur-[140px] mix-blend-screen"></div>
-        <div className="absolute bottom-0 left-10 w-[500px] h-[400px] bg-indigo-600/10 rounded-full blur-[160px] mix-blend-screen"></div>
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[300px] bg-purple-600/5 rounded-full blur-[180px]"></div>
-      </div>
 
       {/* ─── FLOATING ACTION BUTTONS ───────────────────────────────────────── */}
       <motion.div 
